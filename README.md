@@ -1,8 +1,8 @@
 # From Zero to Agentic AI — Learning Journey
 
-A personal, course-focused record of the one-year diploma: **From Zero to Agentic AI**.
+A course-focused record of the **From Zero to Agentic AI — One-Year Diploma**.
 
-This repository contains learning notes, notebooks, exercises, and projects that are created as part of this course. It is updated as each week is studied and its work is completed.
+This repository contains only learning materials and practical work related to the diploma: class notebooks, study notes, exercises, weekly assignments, and course projects.
 
 ## Learning Profile
 
@@ -10,22 +10,25 @@ This repository contains learning notes, notebooks, exercises, and projects that
 |---|---|
 | Learner | Muhammad Farhan |
 | Program | From Zero to Agentic AI — One-Year Diploma |
-| Learning area | Programming Foundations → Data Science & Machine Learning → Deep Learning & Computer Vision → Generative AI & Agentic AI |
+| Course start | 31 October–1 November 2026 |
 | Duration | 52 weeks · 4 stages |
 | Current stage | Stage 1 — Programming Foundations |
 | Current week | Week 01 |
 | Repository status | In progress |
-| Last repository review | 24 December 2026 |
+| Last updated | 24 December 2026 |
 
 ## About This Repository
 
-The goal is to keep the work from this diploma organized and easy to review. Each weekly folder may contain:
+The purpose of this repository is to keep the diploma work organized, understandable, and easy to revise after class.
 
-- A short weekly overview.
-- Class notes and Jupyter notebooks.
-- A study-notes PDF when it has been prepared and checked.
-- Weekly exercises and completed task work.
-- A progress record showing what is complete and what is still pending.
+A weekly folder may include:
+- A weekly overview and learning objectives.
+- Class notebooks with examples and practice.
+- Study notes in PDF format, when available.
+- Weekly tasks and exercises.
+- A progress record for classes, revision, homework, and submissions.
+
+Only course-related work belongs here. Unrelated personal projects, software packages, and automation repositories are maintained separately.
 
 ## Course Roadmap
 
@@ -36,7 +39,7 @@ The goal is to keep the work from this diploma organized and easy to review. Eac
 | Stage 3 | Deep Learning & Computer Vision | 27–39 | Upcoming |
 | Stage 4 | Generative AI & Agentic AI | 40–52 | Upcoming |
 
-The roadmap is a high-level guide. Weekly topics will be added only when they are supported by the class material.
+The roadmap is a high-level structure. Specific weekly topics will be recorded only after they are covered in the course material.
 
 ## Repository Structure
 
@@ -46,7 +49,8 @@ agentic-ai-journey/
 │   ├── week-01/
 │   │   ├── README.md
 │   │   ├── Class-Notes.ipynb
-│   │   └── Class-Notes.pdf        # Add after final PDF review
+│   │   ├── Weekly-Task.ipynb
+│   │   └── MRS_Week_01_Handwritten_Notes.pdf
 │   └── Projects/                  # Course projects only
 ├── 02-data-science-ml/
 ├── 03-deep-learning-cv/
@@ -54,34 +58,41 @@ agentic-ai-journey/
 └── README.md
 ```
 
-Folders and files will be added when the related course work is available. Empty or unrelated project placeholders are not treated as completed work.
+Folders and files will be added as the corresponding course work becomes available.
 
 ## Weekly Progress
 
-This table separates class attendance/material review from homework and submission progress. A week is not marked fully complete until its required work has been checked.
+Progress is tracked separately for classes, study notes, homework, and submissions. A class being studied does not automatically mean its homework or assignment has been completed.
 
-| Week | Classes | Study notes | Homework | Submission | Overall |
-|---:|---|---|---|---|---|
-| 01 | Completed | In preparation | Pending confirmation | Not recorded | In progress |
-| 02–13 | Not started | Not started | Not started | Not recorded | Upcoming |
-| 14–26 | Not started | Not started | Not started | Not recorded | Upcoming |
-| 27–39 | Not started | Not started | Not started | Not recorded | Upcoming |
-| 40–52 | Not started | Not started | Not started | Not recorded | Upcoming |
+| Week | Learning topics | Classes | Study notes | Homework | Submission | Overall |
+|---:|---|---|---|---|---|---|
+| 01 | Orientation & Setup; Python Basics | Complete | PDF available | Pending confirmation | Not recorded | In progress |
+| 02–13 | Programming Foundations | Upcoming | Not started | Not started | Not recorded | Upcoming |
+| 14–26 | Data Science & Machine Learning | Upcoming | Not started | Not started | Not recorded | Upcoming |
+| 27–39 | Deep Learning & Computer Vision | Upcoming | Not started | Not started | Not recorded | Upcoming |
+| 40–52 | Generative AI & Agentic AI | Upcoming | Not started | Not started | Not recorded | Upcoming |
 
-**Progress update rule:** Update the relevant row after each class, study-notes release, homework review, or submission confirmation. Do not mark homework or submission complete without evidence.
+**Progress rule:** Update the relevant week whenever a class, study note, homework task, quiz, or submission is completed and confirmed. Do not mark unverified work as complete.
 
 ## Week 01 — Programming Foundations
 
 Week 01 contains two source lessons:
 
-- **Class 01 — Orientation & Setup:** how programs run, the coding toolkit, installation, professional accounts, and an introduction to AI career paths.
-- **Class 02 — Python Basics:** variables, data types, arithmetic and comparison operators, input, type conversion, f-strings, and a simple shop-bill program.
+1. **Class 01 — Orientation & Setup:** how programs run, the coding toolkit, installation, professional learning accounts, and an introduction to AI career paths.
+2. **Class 02 — Python Basics:** variables, data types, arithmetic and comparison operators, user input, type conversion, f-strings, and the shop-bill example.
 
-Open the [Week 01 folder](./01-programming-foundations/week-01/) for its notes and notebook.
+### Week 01 Learning Materials
+
+| Resource | Description | Status |
+|---|---|---|
+| [Week 01 overview](./01-programming-foundations/week-01/README.md) | Topics, learning files, homework, and progress | Available |
+| [Class notes notebook](./01-programming-foundations/week-01/Class-Notes.ipynb) | Explanations, Python examples, and practice | Available |
+| [Weekly task notebook](./01-programming-foundations/week-01/Weekly-Task.ipynb) | Weekly practice tasks | Available |
+| [Handwritten study-notes PDF](./01-programming-foundations/week-01/MRS_Week_01_Handwritten_Notes.pdf) | Visual revision notes for both classes | Available |
 
 ## Learning Tools
 
-The course introduces tools such as:
+The first class introduces the following learning and development tools:
 
 - Python
 - Visual Studio Code
@@ -89,9 +100,9 @@ The course introduces tools such as:
 - Google Colab
 - Git and GitHub
 
-Other tools will be documented when they are introduced in the course material or used in a course project.
+Additional tools will be documented when they are introduced in the course or used in a course project.
 
-## Professional Profiles
+## Learning Profiles
 
 - [GitHub](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/)

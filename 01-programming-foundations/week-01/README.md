@@ -3,14 +3,16 @@
 **Program:** From Zero to Agentic AI — One-Year Diploma  
 **Stage:** 01 — Programming Foundations  
 **Week:** 01  
-**Class schedule in source files:** Saturday and Sunday  
-**Calendar date:** Not provided in the original class PDFs  
+**Course start:** 31 October 2026  
+**Class dates:** 31 October and 1 November 2026  
 **Level:** Beginner  
 **Learning time:** 60 minutes per class
 
 ## Week Overview
 
-Week 01 introduces the learning environment and the first Python programming concepts. These notes follow the two original class handouts. Their topics, examples, formulas, and task requirements remain the reference for this week.
+Week 01 introduces the learning environment and the first Python programming concepts. This folder follows the two original class handouts. Their topics, examples, formulas, and task requirements remain the reference for this week.
+
+The study materials are designed for revision after class, so learners can revisit each concept, understand the reasoning, and practise independently.
 
 ## Classes
 
@@ -42,9 +44,12 @@ Week 01 introduces the learning environment and the first Python programming con
 
 | File | Purpose | Status |
 |---|---|---|
-| `README.md` | Weekly overview and progress | Available |
-| `Class-Notes.ipynb` | Class notes, code examples, and practice | Available |
-| `Class-Notes.pdf` | Visual study guide for revision | To be added after final review |
+| [`README.md`](./README.md) | Weekly overview and progress record | Available |
+| [`Class-Notes.ipynb`](./Class-Notes.ipynb) | Class notes, explanations, code examples, and practice | Available |
+| [`Weekly-Task.ipynb`](./Weekly-Task.ipynb) | Weekly task notebook | Available |
+| [`MRS_Week_01_Handwritten_Notes.pdf`](./MRS_Week_01_Handwritten_Notes.pdf) | Visual study notes for Class 01 and Class 02 | Available |
+
+**[Open or download the Week 01 study-notes PDF](./MRS_Week_01_Handwritten_Notes.pdf)**
 
 ## Homework — 15 Problems
 
@@ -66,7 +71,7 @@ The original Class 02 notebook groups the homework into these practice areas:
 14. Calculate an Electricity Bill
 15. Create a Student ID Card Using f-Strings
 
-The study guide explains the purpose and thinking steps for each problem. Students should write and test their own solutions.
+The study notes explain the purpose and thinking steps behind the practice. Learners should write and test their own solutions rather than copy answers.
 
 ## Progress Record
 
@@ -74,13 +79,13 @@ The study guide explains the purpose and thinking steps for each problem. Studen
 |---|---|
 | Class 01 source material reviewed | Complete |
 | Class 02 source material reviewed | Complete |
-| Study guide PDF | In preparation |
+| Week 01 study-notes PDF | Available |
 | 15 homework problems | Pending confirmation |
 | Class quiz | Pending confirmation |
 | GitHub and LinkedIn profile tasks | Pending confirmation |
 | Assignment submission | Not recorded |
 
-Statuses will be updated when the work is completed and confirmed.
+**Progress note:** The two class topics and the study-notes PDF are available in this repository. Homework, quiz, profile tasks, and assignment submission remain separate items and will be marked complete only after confirmation.
 
 ## Study and Practice Guidance
 
@@ -90,7 +95,8 @@ Statuses will be updated when the work is completed and confirmed.
 4. Change one input value and observe the result.
 5. Attempt each homework question independently.
 6. Record errors and understand why they happened before moving on.
+7. Revisit the PDF after class when you need a quick visual revision.
 
 ---
 
-**Next class in the source schedule:** Class 03 — Control Flow & Problem Solving (Week 2, Saturday). Topics should be added to this repository only after the relevant class material is available.
+**Next class in the source schedule:** Class 03 — Control Flow & Problem Solving (Week 02, Saturday). Topics should be added to this repository only after the relevant class material is available.
