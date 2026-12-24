@@ -91,10 +91,6 @@ Statuses will be updated when the work is completed and confirmed.
 5. Attempt each homework question independently.
 6. Record errors and understand why they happened before moving on.
 
-## Source Boundary
-
-This folder is for the **From Zero to Agentic AI** diploma only. Other personal projects, applications, packages, and automation repositories are maintained separately.
-
 ---
 
 **Next class in the source schedule:** Class 03 — Control Flow & Problem Solving (Week 2, Saturday). Topics should be added to this repository only after the relevant class material is available.

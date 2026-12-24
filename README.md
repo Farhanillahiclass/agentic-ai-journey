@@ -27,8 +27,6 @@ The goal is to keep the work from this diploma organized and easy to review. Eac
 - Weekly exercises and completed task work.
 - A progress record showing what is complete and what is still pending.
 
-Only course-related learning materials belong here. Unrelated applications, packages, automation projects, and their links are intentionally kept in their own repositories.
-
 ## Course Roadmap
 
 | Stage | Learning area | Weeks | Progress |
