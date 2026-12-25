@@ -14,6 +14,7 @@ This repository contains learning materials and practical work for the diploma: 
 | Duration | 52 weeks · 4 stages |
 | Current stage | Stage 1 — Programming Foundations |
 | Latest completed week | Week 01 |
+| Current learning week | Week 02 |
 | Repository status | In progress |
 | Last updated | 25 December 2026 |
 
@@ -24,7 +25,7 @@ The purpose of this repository is to keep diploma learning organized, understand
 A weekly folder may include:
 - A weekly overview and learning objectives.
 - Class notebooks with examples and practice.
-- Study notes in PDF format.
+- Study notes in PDF format, when available.
 - Weekly tasks and exercises.
 - A progress record for classes, revision, homework, quizzes, and submissions.
 
@@ -51,6 +52,10 @@ agentic-ai-journey/
 │   │   ├── Class-Notes.ipynb
 │   │   ├── Weekly-Task.ipynb
 │   │   └── MRS_Week_01_Handwritten_Notes.pdf
+│   ├── week-02/
+│   │   ├── README.md
+│   │   ├── Class-Notes.ipynb
+│   │   └── Weekly-Task.ipynb
 │   └── Projects/                  # Course projects only
 ├── 02-data-science-ml/
 ├── 03-deep-learning-cv/
@@ -62,26 +67,22 @@ Folders and files will be added as the corresponding course work becomes availab
 
 ## Weekly Progress
 
-Progress is tracked separately for classes, study notes, homework, quizzes, and submissions. A week is marked complete when its learning activities and required task submission are confirmed.
+Progress is tracked separately for classes, study notes, homework, quizzes, and submissions. A week is marked complete only when its learning activities and required task submission are confirmed.
 
 | Week | Learning topics | Classes | Study notes | Homework | Task submission | Overall |
 |---:|---|---|---|---|---|---|
 | 01 | Orientation & Setup; Python Basics | Complete | Complete | Complete | Submitted | **Complete** |
-| 02–13 | Programming Foundations | Upcoming | Not started | Not started | Not submitted | Upcoming |
+| 02 | Control Flow; Problem Solving; Command Line & Git | Recorded in notebook | Notebook updated | 20 exercises listed | Not confirmed | In progress |
+| 03–13 | Programming Foundations | Upcoming | Not started | Not started | Not submitted | Upcoming |
 | 14–26 | Data Science & Machine Learning | Upcoming | Not started | Not started | Not submitted | Upcoming |
 | 27–39 | Deep Learning & Computer Vision | Upcoming | Not started | Not started | Not submitted | Upcoming |
 | 40–52 | Generative AI & Agentic AI | Upcoming | Not started | Not started | Not submitted | Upcoming |
 
-**Week 01 is complete.** Both classes, study notes, homework, and the weekly task submission have been confirmed as completed.
+**Week 01 is complete. Week 02 is being documented.** Week 02 homework and submission are not marked complete without confirmation.
 
 ## Week 01 — Programming Foundations
 
-Week 01 contains two source lessons:
-
-1. **Class 01 — Orientation & Setup:** how programs run, the coding toolkit, installation, professional learning accounts, and an introduction to AI career paths.
-2. **Class 02 — Python Basics:** variables, data types, arithmetic and comparison operators, user input, type conversion, f-strings, and the shop-bill example.
-
-### Week 01 Learning Materials
+Week 01 covered Orientation & Setup and Python Basics.
 
 | Resource | Description | Status |
 |---|---|---|
@@ -90,17 +91,23 @@ Week 01 contains two source lessons:
 | [Weekly task notebook](./01-programming-foundations/week-01/Weekly-Task.ipynb) | Weekly practice task | Submitted |
 | [Handwritten study-notes PDF](./01-programming-foundations/week-01/MRS_Week_01_Handwritten_Notes.pdf) | Visual revision notes for both classes | Complete |
 
+## Week 02 — Control Flow & Git Foundations
+
+Week 02 contains two lessons:
+
+1. **Class 03 — Control Flow & Problem Solving:** decisions with `if`, `elif`, and `else`; logical operators; pseudocode; flowcharts; and dry runs.
+2. **Class 04 — Command Line & Git Basics:** terminal navigation, Git initialisation and status, staging, commits, pushing to GitHub, and Markdown README syntax.
+
+| Resource | Description | Status |
+|---|---|---|
+| [Week 02 overview](./01-programming-foundations/week-02/README.md) | Class topics, notebook review, and progress | Updated |
+| [Class notes notebook](./01-programming-foundations/week-02/Class-Notes.ipynb) | Class 03 and Class 04 notes with added explanations | Updated |
+| [Weekly task notebook](./01-programming-foundations/week-02/Weekly-Task.ipynb) | 20 control-flow and problem-solving exercises | Available |
+| Class notes PDF | Empty placeholder in the current repository | Needs generation |
+
 ## Learning Tools
 
-The first class introduces the following learning and development tools:
-
-- Python
-- Visual Studio Code
-- Jupyter Notebook
-- Google Colab
-- Git and GitHub
-
-Additional tools will be documented when they are introduced in the course or used in a course project.
+The course currently introduces Python, Visual Studio Code, Jupyter Notebook, Google Colab, Git, Git Bash, and GitHub. Additional tools will be documented when introduced in the course material.
 
 ## Learning Profiles
 
