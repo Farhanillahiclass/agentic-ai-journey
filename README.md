@@ -2,7 +2,7 @@
 
 A course-focused record of the **From Zero to Agentic AI — One-Year Diploma**.
 
-This repository contains only learning materials and practical work related to the diploma: class notebooks, study notes, exercises, weekly assignments, and course projects.
+This repository contains learning materials and practical work for the diploma: class notebooks, study notes, exercises, weekly assignments, and course-related projects.
 
 ## Learning Profile
 
@@ -10,23 +10,23 @@ This repository contains only learning materials and practical work related to t
 |---|---|
 | Learner | Muhammad Farhan |
 | Program | From Zero to Agentic AI — One-Year Diploma |
-| Course start | 31 October–1 November 2026 |
+| Course start | 31 October 2026 |
 | Duration | 52 weeks · 4 stages |
 | Current stage | Stage 1 — Programming Foundations |
-| Current week | Week 01 |
+| Latest completed week | Week 01 |
 | Repository status | In progress |
-| Last updated | 24 December 2026 |
+| Last updated | 25 December 2026 |
 
 ## About This Repository
 
-The purpose of this repository is to keep the diploma work organized, understandable, and easy to revise after class.
+The purpose of this repository is to keep diploma learning organized, understandable, and easy to revise after class.
 
 A weekly folder may include:
 - A weekly overview and learning objectives.
 - Class notebooks with examples and practice.
-- Study notes in PDF format, when available.
+- Study notes in PDF format.
 - Weekly tasks and exercises.
-- A progress record for classes, revision, homework, and submissions.
+- A progress record for classes, revision, homework, quizzes, and submissions.
 
 Only course-related work belongs here. Unrelated personal projects, software packages, and automation repositories are maintained separately.
 
@@ -62,17 +62,17 @@ Folders and files will be added as the corresponding course work becomes availab
 
 ## Weekly Progress
 
-Progress is tracked separately for classes, study notes, homework, and submissions. A class being studied does not automatically mean its homework or assignment has been completed.
+Progress is tracked separately for classes, study notes, homework, quizzes, and submissions. A week is marked complete when its learning activities and required task submission are confirmed.
 
-| Week | Learning topics | Classes | Study notes | Homework | Submission | Overall |
+| Week | Learning topics | Classes | Study notes | Homework | Task submission | Overall |
 |---:|---|---|---|---|---|---|
-| 01 | Orientation & Setup; Python Basics | Complete | PDF available | Pending confirmation | Not recorded | In progress |
-| 02–13 | Programming Foundations | Upcoming | Not started | Not started | Not recorded | Upcoming |
-| 14–26 | Data Science & Machine Learning | Upcoming | Not started | Not started | Not recorded | Upcoming |
-| 27–39 | Deep Learning & Computer Vision | Upcoming | Not started | Not started | Not recorded | Upcoming |
-| 40–52 | Generative AI & Agentic AI | Upcoming | Not started | Not started | Not recorded | Upcoming |
+| 01 | Orientation & Setup; Python Basics | Complete | Complete | Complete | Submitted | **Complete** |
+| 02–13 | Programming Foundations | Upcoming | Not started | Not started | Not submitted | Upcoming |
+| 14–26 | Data Science & Machine Learning | Upcoming | Not started | Not started | Not submitted | Upcoming |
+| 27–39 | Deep Learning & Computer Vision | Upcoming | Not started | Not started | Not submitted | Upcoming |
+| 40–52 | Generative AI & Agentic AI | Upcoming | Not started | Not started | Not submitted | Upcoming |
 
-**Progress rule:** Update the relevant week whenever a class, study note, homework task, quiz, or submission is completed and confirmed. Do not mark unverified work as complete.
+**Week 01 is complete.** Both classes, study notes, homework, and the weekly task submission have been confirmed as completed.
 
 ## Week 01 — Programming Foundations
 
@@ -85,10 +85,10 @@ Week 01 contains two source lessons:
 
 | Resource | Description | Status |
 |---|---|---|
-| [Week 01 overview](./01-programming-foundations/week-01/README.md) | Topics, learning files, homework, and progress | Available |
-| [Class notes notebook](./01-programming-foundations/week-01/Class-Notes.ipynb) | Explanations, Python examples, and practice | Available |
-| [Weekly task notebook](./01-programming-foundations/week-01/Weekly-Task.ipynb) | Weekly practice tasks | Available |
-| [Handwritten study-notes PDF](./01-programming-foundations/week-01/MRS_Week_01_Handwritten_Notes.pdf) | Visual revision notes for both classes | Available |
+| [Week 01 overview](./01-programming-foundations/week-01/README.md) | Topics, learning files, homework, and progress | Complete |
+| [Class notes notebook](./01-programming-foundations/week-01/Class-Notes.ipynb) | Explanations, Python examples, and practice | Complete |
+| [Weekly task notebook](./01-programming-foundations/week-01/Weekly-Task.ipynb) | Weekly practice task | Submitted |
+| [Handwritten study-notes PDF](./01-programming-foundations/week-01/MRS_Week_01_Handwritten_Notes.pdf) | Visual revision notes for both classes | Complete |
 
 ## Learning Tools
 

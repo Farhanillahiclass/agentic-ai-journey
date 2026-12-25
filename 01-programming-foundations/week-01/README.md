@@ -6,13 +6,15 @@
 **Course start:** 31 October 2026  
 **Class dates:** 31 October and 1 November 2026  
 **Level:** Beginner  
-**Learning time:** 60 minutes per class
+**Learning time:** 60 minutes per class  
+**Week status:** Complete  
+**Weekly task:** Submitted
 
 ## Week Overview
 
-Week 01 introduces the learning environment and the first Python programming concepts. This folder follows the two original class handouts. Their topics, examples, formulas, and task requirements remain the reference for this week.
+Week 01 introduced the learning environment and the first Python programming concepts. This folder follows the two original class handouts. Their topics, examples, formulas, and task requirements remain the reference for this week.
 
-The study materials are designed for revision after class, so learners can revisit each concept, understand the reasoning, and practise independently.
+These materials are kept for revision after class, so learners can revisit each concept, understand the reasoning, and practise independently.
 
 ## Classes
 
@@ -27,6 +29,8 @@ The study materials are designed for revision after class, so learners can revis
 - AI career directions and the four-stage learning roadmap.
 - In-class practice: print a greeting, repeat it in Colab, and use Python as a calculator.
 
+**Class status: Complete**
+
 ### Class 02 — Python Basics
 
 - Variables and naming rules.
@@ -40,20 +44,34 @@ The study materials are designed for revision after class, so learners can revis
 - The original MRS shop-bill example.
 - In-class tasks: About Me, Celsius to Fahrenheit, and Split the Bill.
 
+**Class status: Complete**
+
 ## Week 01 Learning Files
 
 | File | Purpose | Status |
 |---|---|---|
-| [`README.md`](./README.md) | Weekly overview and progress record | Available |
-| [`Class-Notes.ipynb`](./Class-Notes.ipynb) | Class notes, explanations, code examples, and practice | Available |
-| [`Weekly-Task.ipynb`](./Weekly-Task.ipynb) | Weekly task notebook | Available |
-| [`MRS_Week_01_Handwritten_Notes.pdf`](./MRS_Week_01_Handwritten_Notes.pdf) | Visual study notes for Class 01 and Class 02 | Available |
+| [`README.md`](./README.md) | Weekly overview and progress record | Complete |
+| [`Class-Notes.ipynb`](./Class-Notes.ipynb) | Class notes, explanations, code examples, and practice | Complete |
+| [`Weekly-Task.ipynb`](./Weekly-Task.ipynb) | Weekly practice task | Submitted |
+| [`MRS_Week_01_Handwritten_Notes.pdf`](./MRS_Week_01_Handwritten_Notes.pdf) | Visual study notes for Class 01 and Class 02 | Complete |
 
 **[Open or download the Week 01 study-notes PDF](./MRS_Week_01_Handwritten_Notes.pdf)**
 
+## Study Notes — PDF Review
+
+The uploaded PDF in this folder was checked before updating this progress record.
+
+- File: `MRS_Week_01_Handwritten_Notes.pdf`
+- Page count: 35 A4 pages.
+- Handwriting fonts detected: Patrick Hand Regular and Kalam Bold.
+- Code font detected: DejaVu Sans Mono.
+- Clickable link annotations detected: 150.
+
+The PDF is present in the repository and includes embedded handwriting-style and code fonts, plus link annotations. This was a structural PDF check; the PDF itself was not changed during this README update.
+
 ## Homework — 15 Problems
 
-The original Class 02 notebook groups the homework into these practice areas:
+The Class 02 homework contains these practice areas:
 
 1. Print Your Introduction
 2. Store Personal Details in Variables
@@ -71,32 +89,35 @@ The original Class 02 notebook groups the homework into these practice areas:
 14. Calculate an Electricity Bill
 15. Create a Student ID Card Using f-Strings
 
-The study notes explain the purpose and thinking steps behind the practice. Learners should write and test their own solutions rather than copy answers.
+**Homework status: Complete**  
+**Weekly task submission: Submitted**
 
-## Progress Record
+## Week 01 Progress Record
 
 | Activity | Status |
 |---|---|
-| Class 01 source material reviewed | Complete |
-| Class 02 source material reviewed | Complete |
-| Week 01 study-notes PDF | Available |
-| 15 homework problems | Pending confirmation |
-| Class quiz | Pending confirmation |
-| GitHub and LinkedIn profile tasks | Pending confirmation |
-| Assignment submission | Not recorded |
+| Class 01 — Orientation & Setup | Complete |
+| Class 02 — Python Basics | Complete |
+| Study-notes PDF | Complete |
+| 15 homework problems | Complete |
+| Class quiz and revision | Complete |
+| GitHub and LinkedIn profile tasks | Complete |
+| Weekly task | Submitted |
 
-**Progress note:** The two class topics and the study-notes PDF are available in this repository. Homework, quiz, profile tasks, and assignment submission remain separate items and will be marked complete only after confirmation.
+<badge>Week 01 Complete</badge>
 
-## Study and Practice Guidance
+All Week 01 learning activities are complete, and the weekly task has been submitted.
 
-1. Read the explanation before running the code.
+## Revision Guidance
+
+1. Revisit the explanation before running the code.
 2. Predict the output before executing each example.
 3. Run notebook cells in order.
 4. Change one input value and observe the result.
-5. Attempt each homework question independently.
+5. Review the homework questions and your submitted work.
 6. Record errors and understand why they happened before moving on.
-7. Revisit the PDF after class when you need a quick visual revision.
+7. Use the PDF for visual revision after class.
 
 ---
 
-**Next class in the source schedule:** Class 03 — Control Flow & Problem Solving (Week 02, Saturday). Topics should be added to this repository only after the relevant class material is available.
+**Next step:** Continue with Week 02 when the next class material is available. New topics will be documented from their actual course material.
