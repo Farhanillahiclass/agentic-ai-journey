@@ -170,7 +170,7 @@ Shows repeated invalid whole-number input messages, Ahmad's completed 337-unit b
 - [x] Run the project tests locally (learner-confirmed).
 - [x] Capture and upload the program-run screenshots.
 - [x] Push this project folder and screenshots to GitHub.
-- [ ] Prepare the LinkedIn project post and tag Muhammad Ramzan and MRS.
-- [ ] Submit the GitHub folder URL and LinkedIn post URL through the MRS LMS.
+- [x] Prepare the LinkedIn project post and tag Muhammad Ramzan and MRS.
+- [x] Submit the GitHub folder URL and LinkedIn post URL through the MRS LMS.
 
 Do not mark the LMS assignment submitted until the submission is actually completed.
