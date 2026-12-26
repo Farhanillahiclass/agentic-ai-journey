@@ -1,77 +1,79 @@
-# Week 02 — Control Flow & Problem Solving
+# Week 02 — Control Flow & Git Foundations
 
-**Program:** From Zero to Agentic AI — One-Year Diploma  
-**Stage:** 01 — Programming Foundations  
-**Week:** 02  
-**Level:** Beginner  
-**Learning status:** In progress
+<small>From Zero to Agentic AI · One-Year Diploma · Stage 01</small>
 
-## Week Overview
+| Course detail | Record |
+|---|---|
+| Week | 02 |
+| Classes | Class 03 and Class 04 |
+| Level | Beginner |
+| Learning status | In progress |
+| Weekly task | 20 exercises · submission not confirmed |
 
-Week 02 builds on the Python fundamentals from Week 01. It introduces decision-making in Python and a basic workflow for working with the command line, Git, and GitHub.
+## 1. Week Overview
 
-This README and the class notebook are based on the Week 02 material already present in this repository. The original class topics and the 20 weekly-task questions are preserved.
+Week 02 builds on Python basics and introduces program decisions, logical conditions, structured problem solving, terminal navigation, Git, GitHub, and Markdown.
 
-## Classes
+The class notebook is arranged as one connected learning experience. Each concept is followed by its related official MRS teaching example. Personal weekly-task solutions are kept in a separate practice section.
+
+## 2. Learning Outcomes
+
+By the end of this week, the learner should be able to:
+
+- Explain Boolean conditions and decision flow.
+- Use `if`, `else`, and `elif`.
+- Combine conditions with `and`, `or`, and `not`.
+- Plan a solution using pseudocode, flowcharts, and dry runs.
+- Navigate folders using basic terminal commands.
+- Explain the difference between Git and GitHub.
+- Use the basic Git workflow: status, add, commit, log, remote, push, and pull.
+- Create a readable Markdown README.
+
+## 3. Class Schedule
 
 ### Class 03 — Control Flow & Problem Solving
 
-Topics recorded in the class notebook:
-
-- Conditions and Boolean results: `True` and `False`.
-- Making a decision with `if`.
-- Choosing between two paths with `if ... else`.
-- Checking multiple conditions with `if ... elif ... else`.
+- Conditions and Boolean values: `True` and `False`.
+- Single decisions with `if`.
+- Two-way decisions with `if ... else`.
+- Multiple branches with `if ... elif ... else`.
 - Logical operators: `and`, `or`, and `not`.
-- Planning a solution with pseudocode.
-- Representing decisions with flowcharts.
-- Tracing a program manually with a dry run.
-- Applying decisions to examples such as even/odd checks, grades, and a shop discount.
+- Problem-solving sequence: understand, plan, pseudocode, flowchart, code, and test.
+- Dry runs and boundary-value checks.
+- Official examples include rain/umbrella, even/odd, grades, logical conditions, and the shop discount rule.
 
 ### Class 04 — Command Line & Git Basics
 
-Topics recorded in the class notebook:
-
-- Terminal navigation: `pwd`, `ls`, `mkdir`, `cd`, and `clear`.
-- Initialising a Git repository with `git init`.
+- Terminal navigation: `pwd`, `ls`, `mkdir`, and `cd`.
+- Git and GitHub concepts.
+- Repository setup with `git init`.
 - Checking changes with `git status`.
-- Staging changes with `git add`.
-- Recording a snapshot with `git commit`.
-- Reviewing history with `git log --oneline`.
-- Connecting a remote repository and pushing to GitHub.
-- Writing a README using Markdown headings, lists, bold text, links, and inline code.
+- Staging and committing with `git add` and `git commit`.
+- Reviewing history with `git log`.
+- Remote repositories, pushing, and pulling.
+- README formatting with Markdown.
 
-**Important distinction:** Git Bash commands are terminal commands. They are not Python statements and should not be run in a Python code cell.
+**Environment note:** Commands beginning with `!` in the official notebook are Jupyter shell examples. In normal Windows work, use Git Bash for terminal commands. Do not paste shell commands into a normal Python cell.
 
-## Learning Files
+## 4. Notebook Learning Flow
 
-| File | Purpose | Status |
-|---|---|---|
-| [`README.md`](./README.md) | Week overview, topics, file inventory, and progress | Updated |
-| [`Class-Notes.ipynb`](./Class-Notes.ipynb) | Class 03 and Class 04 notes, examples, and added explanations | Updated |
-| [`Weekly-Task.ipynb`](./Weekly-Task.ipynb) | Original set of 20 practice problems | Available |
-| `Class-Notes.pdf` | PDF version of class notes | Empty 0-byte placeholder; not a usable PDF |
+The [Class-Notes notebook](./Class-Notes.ipynb) follows this structure:
 
-## Notebook Review — Findings and Clarifications
+1. Week overview and learning guide.
+2. Class 03 — concept explanations followed by matching official MRS code.
+3. Class 04 — terminal and Git concepts with the official course examples.
+4. Your original weekly-task solutions in a separate practice section.
+5. Self-check questions and revision checklist.
 
-The existing class notebook contains 14 cells: 8 Markdown cells and 6 code cells. It includes five live Python examples for Class 03 and notes for Class 04.
+## 5. Source and Code Integrity
 
-The notebook has been expanded with additional beginner-friendly explanations while preserving the original lesson material.
+- **Official lecture source:** [RamzanPUCIT/MRS-AI-Course](https://github.com/RamzanPUCIT/MRS-AI-Course).
+- Official lecture code is retained as teaching material.
+- Personal solutions are retained from this repository's original `Weekly-Task.ipynb`.
+- Official lecture examples and personal task solutions are not interchangeable.
+- Differences in source wording or examples are documented rather than silently rewritten.
 
-### Points to review while practising
-
-1. **Temperature category mismatch:** the task description says Cold below 15°C, Pleasant from 15–30°C, and Hot above 30°C. The existing example code uses additional Warm and Extremely Hot ranges. These are not the same rule. Follow the exact range stated by your instructor; the original example is retained as a class example and the mismatch is documented.
-2. **Grade boundaries:** the grade example checks ranges from 0 to 100. Test boundary values such as 39, 40, 59, 60, 69, 70, 79, 80, 100, and values outside the valid range.
-3. **Triangle classification:** equal-side comparisons classify side patterns, but a complete solution should first verify that all sides are positive and satisfy the triangle inequality.
-4. **Ticket age input:** the original code should be tested with a negative age because its final `else` branch otherwise treats any remaining value as the oldest age group.
-5. **Dry-run discipline:** compare the expected result with the actual result. Saved notebook output is only an example from a previous run; it does not prove every possible input works.
-6. **Git workflow:** `git add .` stages all changes in the current repository. Check `git status` first so unrelated files are not accidentally included.
-
-These are review observations, not changes to the original weekly-task requirements.
-
-## Weekly Task — 20 Problems
-
-The existing `Weekly-Task.ipynb` contains 20 exercises:
+## 6. Weekly Task — 20 Problems
 
 1. Even or Odd
 2. Can Vote
@@ -94,35 +96,50 @@ The existing `Weekly-Task.ipynb` contains 20 exercises:
 19. Parking Fee
 20. Quadrant or Axis
 
-The weekly task asks learners to solve all 20 problems and run the notebook cells so outputs are visible.
+## 7. Review Notes
 
-**Task status:** The task file is available. Completion and submission have not been confirmed, so this README does not mark it as submitted.
+1. **Temperature categories:** The assignment wording says Cold below 15°C, Pleasant from 15°C through 30°C, and Hot above 30°C. The original personal solution has additional categories. The difference is documented; the original code is preserved.
+2. **Grade boundaries:** Test the exact boundary values and values outside the valid range.
+3. **Triangle classification and validity:** First check that side lengths are positive and satisfy the triangle inequality; then classify the side pattern.
+4. **Age input:** Consider invalid negative ages rather than allowing them to fall into an ordinary age category.
+5. **Dry runs:** Trace variable values line by line and compare expected and actual results.
+6. **Git safety:** Run `git status` before staging. `git add .` can include unrelated files.
 
-## Progress Tracker
+These are study and review observations, not silent edits to the task requirements.
+
+## 8. Learning Files
+
+| Resource | Purpose | Status |
+|---|---|---|
+| [Week 02 guide](./README.md) | Topics, source notes, exercises, and progress | Updated |
+| [Class notes notebook](./Class-Notes.ipynb) | Connected lessons, official examples, and personal practice | Updated |
+| [Weekly task notebook](./Weekly-Task.ipynb) | Original task statements and solutions | Available |
+| Class notes PDF | PDF copy of the notebook | Not available yet |
+
+## 9. Progress Tracker
 
 | Activity | Status |
 |---|---|
-| Class 03 — Control Flow & Problem Solving | Recorded in notebook |
-| Class 04 — Command Line & Git Basics | Recorded in notebook |
-| Class notes notebook review | Complete |
-| Additional explanations in notebook | Added |
-| Weekly task — 20 problems | Available; completion not confirmed |
+| Class 03 — Control Flow & Problem Solving | Notes documented |
+| Class 04 — Command Line & Git Basics | Notes documented |
+| Integrated class notebook | Updated |
+| 20 weekly exercises | Available |
+| Weekly task completion | Not confirmed |
 | Task submission | Not confirmed |
-| Class notes PDF | Needs generation |
+| Class notes PDF | Not generated |
 
-## How to Study This Week
+**Week 02 status: In progress.** This record does not claim the weekly task has been submitted.
 
-1. Read the Markdown explanation before running a code cell.
-2. Predict which branch should execute.
-3. Write down the condition and its Boolean result.
-4. Run the cell and compare the output with your prediction.
-5. Test boundary values, not only the example input.
-6. For each problem, write a short plan before writing Python code.
-7. Draw a flowchart for problems with several decision paths.
-8. Use a dry-run table to track variable values line by line.
-9. Practise Git commands in a safe practice folder and check `git status` before staging.
-10. Keep the weekly task separate from the class-notes notebook.
+## 10. Revision Routine
+
+1. Read one concept at a time.
+2. Predict which branch will run.
+3. Write down the Boolean result.
+4. Run the official example and compare.
+5. Test boundary values.
+6. Complete the personal weekly exercises independently.
+7. Practise Git commands in a test folder and inspect `git status`.
 
 ---
 
-**Next step:** Finish and verify the 20 weekly exercises, then record the actual submission status.
+**Next:** Continue with the next official MRS class material when it becomes available.
