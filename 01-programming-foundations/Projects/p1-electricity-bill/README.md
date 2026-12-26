@@ -86,7 +86,9 @@ Next-slab tip: 1 more unit enters slab 2 (101 units).
 ```text
 p1-electricity-bill/
 ├── p1_bill_calculator.ipynb
-└── README.md
+├── README.md
+└── screenshots/
+    └── README.md
 ```
 
 ## Functions used
@@ -108,16 +110,46 @@ p1-electricity-bill/
 
 Variables, arithmetic, comparisons, `if / elif / else`, `while` loops, string methods, f-strings, functions, parameters, return values and docstrings.
 
-## Testing checklist
+## Automated calculation tests
 
-- [x] 0 units
-- [x] 100 units
-- [x] 101 units
-- [x] 250 units
-- [x] 450 units
-- [x] 250-unit tax and payable amounts
-- [ ] Interactive multi-customer run completed by learner
-- [ ] Screenshot added after running the notebook
+Run the **Calculation checks** cell after defining the project functions. It now checks 12 progressive-slab values: 0, 100, 101, 200, 201, 250, 300, 301, 400, 401 and 450 units, plus five meter-reading subtraction cases and complete bill totals for 250 and 450 units.
+
+The test cell uses Python `assert` statements and no third-party testing package.
+
+## Manual test plan
+
+Run these through the interactive dashboard as well:
+
+| Test | Input / action | Expected result |
+|---|---|---|
+| Empty customer name | Press Enter without a name | Ask again; do not accept blank name |
+| Non-numeric reading | Enter `abc` | Show validation message and ask again |
+| Decimal reading | Enter `100.5` | Reject; whole numbers only |
+| Negative reading | Enter `-1` | Reject; non-negative whole numbers only |
+| Current below previous | Previous `500`, current `499` | Reject current reading and ask again |
+| Zero units | Previous `1000`, current `1000` | Zero energy charges; fixed charges and tax still apply |
+| Multiple customers | Complete one bill, enter `y`, complete another, enter `n` | Both bills processed; summary counts both |
+| Invalid continue choice | Enter something other than `y` or `n` | Ask for `y` or `n` again |
+| Highest bill | Enter two customers with different bills | Summary names the customer with the larger within-due-date amount |
+
+## Test completion checklist
+
+- [x] Automated slab boundary/range assertions added to the notebook.
+- [x] Meter-reading subtraction assertions added.
+- [x] Full 250-unit and 450-unit bill assertions added.
+- [x] Learner reports completing the project test runs locally.
+- [ ] Re-run the expanded notebook test cell after pulling this update and confirm the PASS output is visible.
+- [ ] Capture the final dashboard/bill screenshot and save it in `screenshots/`.
+
+## Screenshots
+
+Add your real VS Code/Jupyter screenshots to the `screenshots/` folder. Suggested filenames:
+
+- `01-calculation-tests-passed.png`
+- `02-customer-bill.png`
+- `03-final-summary.png`
+
+Do not use placeholder or generated images as proof of a real program run.
 
 ## Assignment milestones
 
