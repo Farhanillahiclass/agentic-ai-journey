@@ -11,6 +11,7 @@ A beginner-friendly Python billing application that converts meter readings into
 
 - `p1_bill_calculator.ipynb` — complete, sequenced Jupyter Notebook with functions, validation, slab calculations, test cases and interactive dashboard.
 - `README.md` — project guide, calculation rules and sample runs.
+- `screenshots/` — genuine screenshots from local program runs, documenting validation, customer bills and the final multi-customer summary.
 
 ## Requirements
 
@@ -88,6 +89,8 @@ p1-electricity-bill/
 ├── p1_bill_calculator.ipynb
 ├── README.md
 └── screenshots/
+    ├── 01-meter-validation-and-customer-bill.png
+    ├── 02-input-validation-and-final-summary.png
     └── README.md
 ```
 
@@ -112,7 +115,7 @@ Variables, arithmetic, comparisons, `if / elif / else`, `while` loops, string me
 
 ## Automated calculation tests
 
-Run the **Calculation checks** cell after defining the project functions. It now checks 11 progressive-slab values: 0, 100, 101, 200, 201, 250, 300, 301, 400, 401 and 450 units, plus five meter-reading subtraction cases and complete bill totals for 250 and 450 units.
+Run the **Calculation checks** cell after defining the project functions. It checks 11 progressive-slab values: 0, 100, 101, 200, 201, 250, 300, 301, 400, 401 and 450 units, plus five meter-reading subtraction cases and complete bill totals for 250 and 450 units.
 
 The test cell uses Python `assert` statements and no third-party testing package.
 
@@ -138,18 +141,24 @@ Run these through the interactive dashboard as well:
 - [x] Meter-reading subtraction assertions added.
 - [x] Full 250-unit and 450-unit bill assertions added.
 - [x] Learner reports completing the project test runs locally.
-- [ ] Re-run the expanded notebook test cell after pulling this update and confirm the PASS output is visible.
-- [ ] Capture the final dashboard/bill screenshot and save it in `screenshots/`.
+- [x] Two genuine program-run screenshots uploaded and reviewed.
+- [ ] Re-run the expanded notebook test cell after pulling any later notebook changes and confirm the PASS output is visible.
 
 ## Screenshots
 
-Add your real VS Code/Jupyter screenshots to the `screenshots/` folder. Suggested filenames:
+The following screenshots were captured from the local program run:
 
-- `01-calculation-tests-passed.png`
-- `02-customer-bill.png`
-- `03-final-summary.png`
+### 1. Meter validation and customer bill
 
-Do not use placeholder or generated images as proof of a real program run.
+Shows the program rejecting a current meter reading lower than the previous reading, then displaying Ali's completed bill for 272 units, including slab-wise charges, tax, late surcharge and the next-slab tip.
+
+![Meter validation and customer bill](screenshots/01-meter-validation-and-customer-bill.png)
+
+### 2. Input validation and final billing summary
+
+Shows repeated invalid whole-number input messages, Ahmad's completed 337-unit bill, and the final summary for two customers with 609 total units. The summary identifies Ahmad as the highest-bill customer.
+
+![Input validation and final billing summary](screenshots/02-input-validation-and-final-summary.png)
 
 ## Assignment milestones
 
@@ -158,9 +167,9 @@ Do not use placeholder or generated images as proof of a real program run.
 
 ## Submission checklist
 
-- [ ] Run all notebook cells and ensure outputs are visible.
-- [ ] Capture a screenshot of a completed bill/dashboard and add it to this folder.
-- [ ] Push this project folder to GitHub.
+- [x] Run the project tests locally (learner-confirmed).
+- [x] Capture and upload the program-run screenshots.
+- [x] Push this project folder and screenshots to GitHub.
 - [ ] Prepare the LinkedIn project post and tag Muhammad Ramzan and MRS.
 - [ ] Submit the GitHub folder URL and LinkedIn post URL through the MRS LMS.
 
