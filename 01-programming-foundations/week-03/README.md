@@ -44,9 +44,9 @@ Week 03 introduces loops and strings. The assessed project supplied with the cou
 ## LMS activity and repository separation
 
 - The P1 capstone is maintained in the central `Projects` directory.
-- Keep the P1 project notebook separate from weekly practice notebooks.
-- Keep the Week 03 study PDF separate from project deliverables.
-- **Repository audit note:** the existing `Week_03_Assignment.ipynb` is titled “Week 3 — Weekly Task” and contains Loops & Strings practice exercises. It has been preserved unchanged; it is not the P1 capstone notebook.
+- `Week_03_Assignment.ipynb` contains the learner's Week 03 Loops & Strings assignment code. Its notebook title is now labelled correctly as **Week 03 — Assignment: Loops & Strings**.
+- Keep the P1 Smart Electricity Bill Calculator separate in the central `Projects` directory.
+- Keep the Week 03 study PDF separate from both assignment and project deliverables.
 
 ## Progress
 
