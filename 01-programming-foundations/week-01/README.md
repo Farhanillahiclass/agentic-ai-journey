@@ -1,123 +1,129 @@
 # Week 01 — Programming Foundations
 
-**Program:** From Zero to Agentic AI — One-Year Diploma  
-**Stage:** 01 — Programming Foundations  
-**Week:** 01  
-**Course start:** 31 October 2026  
-**Class dates:** 31 October and 1 November 2026  
-**Level:** Beginner  
-**Learning time:** 60 minutes per class  
-**Week status:** Complete  
-**Weekly task:** Submitted
+<small>From Zero to Agentic AI · One-Year Diploma · Stage 01</small>
 
-## Week Overview
+| Course detail | Record |
+|---|---|
+| Week | 01 |
+| Classes | Class 01 and Class 02 |
+| Dates | 31 October and 1 November 2026 |
+| Level | Beginner |
+| Class duration | 60 minutes each |
+| Week status | Complete |
+| Weekly task | Submitted |
 
-Week 01 introduced the learning environment and the first Python programming concepts. This folder follows the two original class handouts. Their topics, examples, formulas, and task requirements remain the reference for this week.
+## 1. Week Overview
 
-These materials are kept for revision after class, so learners can revisit each concept, understand the reasoning, and practise independently.
+Week 01 establishes the programming environment and introduces the foundations of Python. The material is organized for revision: understand the concept, inspect the example, predict the result, run the code, and practise independently.
 
-## Classes
+The official MRS course repository is the reference for lecture content. This repository is the learner's personal notebook and progress record.
+
+## 2. Learning Outcomes
+
+By the end of this week, the learner should be able to:
+
+- Explain how programs run and how Python executes instructions.
+- Use Python, VS Code, Jupyter Notebook, and Google Colab at a beginner level.
+- Write a first program using `print()`.
+- Create variables and identify `int`, `float`, `str`, and `bool`.
+- Apply arithmetic and comparison operators.
+- Read input, convert data types, and format output with f-strings.
+- Break a simple problem into input, process, and output.
+
+## 3. Class Schedule
 
 ### Class 01 — Orientation & Setup
+**Date:** 31 October 2026
 
-- How a computer runs a program and how the Python interpreter executes code.
+- How programs run and how the Python interpreter executes code.
 - Python files and Jupyter Notebook cells.
 - The roles of Python, VS Code, Jupyter, and Google Colab.
-- Installing Python and VS Code on Windows.
-- Creating a first Python program and a Colab notebook.
-- Professional learning accounts: Google, GitHub, LinkedIn, Kaggle, and Hugging Face.
-- AI career directions and the four-stage learning roadmap.
-- In-class practice: print a greeting, repeat it in Colab, and use Python as a calculator.
-
-**Class status: Complete**
+- Setting up the beginner programming environment.
+- Creating and running a first Python program.
+- Using Python as a calculator.
+- Introduction to learning accounts and AI career directions.
 
 ### Class 02 — Python Basics
+**Date:** 1 November 2026
 
 - Variables and naming rules.
-- The four basic data types: `int`, `float`, `str`, and `bool`.
+- Data types: `int`, `float`, `str`, and `bool`.
 - Checking types with `type()`.
 - Arithmetic operators: `+`, `-`, `*`, `/`, `//`, `%`, and `**`.
 - Comparison operators: `>`, `<`, `==`, and `!=`.
 - User input with `input()`.
 - Type conversion with `int()`, `float()`, and `str()`.
 - Formatted output with f-strings.
-- The original MRS shop-bill example.
-- In-class tasks: About Me, Celsius to Fahrenheit, and Split the Bill.
+- The MRS shop-bill example.
+- In-class practice: About Me, Celsius to Fahrenheit, and Split the Bill.
 
-**Class status: Complete**
+## 4. Learning Resources
 
-## Week 01 Learning Files
-
-| File | Purpose | Status |
+| Resource | Purpose | Status |
 |---|---|---|
-| [`README.md`](./README.md) | Weekly overview and progress record | Complete |
-| [`Class-Notes.ipynb`](./Class-Notes.ipynb) | Class notes, explanations, code examples, and practice | Complete |
-| [`Weekly-Task.ipynb`](./Weekly-Task.ipynb) | Weekly practice task | Submitted |
-| [`MRS_Week_01_Handwritten_Notes.pdf`](./MRS_Week_01_Handwritten_Notes.pdf) | Visual study notes for Class 01 and Class 02 | Complete |
+| [Class notes notebook](./Class-Notes.ipynb) | Connected notes, examples, explanations, and practice | Updated |
+| [Weekly task notebook](./Weekly-Task.ipynb) | Original weekly practice task | Submitted |
+| [Handwritten notes PDF](./MRS_Week_01_Handwritten_Notes.pdf) | 35-page visual revision resource | Available |
 
-**[Open or download the Week 01 study-notes PDF](./MRS_Week_01_Handwritten_Notes.pdf)**
+## 5. Notebook Structure
 
-## Study Notes — PDF Review
+The class notebook is arranged in a consistent learning sequence:
 
-The uploaded PDF in this folder was checked before updating this progress record.
+1. Class 01 — Orientation & Setup.
+2. First Python program.
+3. Class 02 — Python Basics.
+4. Problem-solving deep dive.
+5. Homework — 15 problems, each with reasoning and a code example.
+6. Key takeaways and revision checklist.
+
+## 6. Homework — 15 Problems
+
+1. Print Your Introduction.
+2. Store Personal Details in Variables.
+3. Swap Two Variables.
+4. Predict and Check Data Types.
+5. Store Student Marks and Their Data Types.
+6. Convert Values Between Data Types.
+7. Perform Four Arithmetic Operations.
+8. Convert Minutes into Hours and Remaining Minutes.
+9. Find the Last Digit of a Number.
+10. Calculate Rectangle Area and Perimeter.
+11. Convert Kilometres into Metres and Centimetres.
+12. Calculate Three-Subject Total and Average.
+13. Calculate Simple Interest.
+14. Calculate an Electricity Bill.
+15. Create a Student ID Card Using f-Strings.
+
+## 7. Study Notes PDF
 
 - File: `MRS_Week_01_Handwritten_Notes.pdf`
-- Page count: 35 A4 pages.
-- Handwriting fonts detected: Patrick Hand Regular and Kalam Bold.
-- Code font detected: DejaVu Sans Mono.
-- Clickable link annotations detected: 150.
+- Length: 35 A4 pages.
+- Includes handwriting-style fonts, a monospaced code font, and clickable link annotations.
 
-The PDF is present in the repository and includes embedded handwriting-style and code fonts, plus link annotations. This was a structural PDF check; the PDF itself was not changed during this README update.
-
-## Homework — 15 Problems
-
-The Class 02 homework contains these practice areas:
-
-1. Print Your Introduction
-2. Store Personal Details in Variables
-3. Swap Two Variables
-4. Predict and Check Data Types
-5. Store Student Marks and Their Data Types
-6. Convert Values Between Data Types
-7. Perform Four Arithmetic Operations
-8. Convert Minutes into Hours and Remaining Minutes
-9. Find the Last Digit of a Number
-10. Calculate Rectangle Area and Perimeter
-11. Convert Kilometres into Metres and Centimetres
-12. Calculate Three-Subject Total and Average
-13. Calculate Simple Interest
-14. Calculate an Electricity Bill
-15. Create a Student ID Card Using f-Strings
-
-**Homework status: Complete**  
-**Weekly task submission: Submitted**
-
-## Week 01 Progress Record
+## 8. Progress Record
 
 | Activity | Status |
 |---|---|
 | Class 01 — Orientation & Setup | Complete |
 | Class 02 — Python Basics | Complete |
-| Study-notes PDF | Complete |
+| Class notes | Complete |
+| Handwritten study-notes PDF | Available |
 | 15 homework problems | Complete |
 | Class quiz and revision | Complete |
 | GitHub and LinkedIn profile tasks | Complete |
 | Weekly task | Submitted |
 
-<badge>Week 01 Complete</badge>
+**Week 01 status: Complete.**
 
-All Week 01 learning activities are complete, and the weekly task has been submitted.
+## 9. Revision Routine
 
-## Revision Guidance
-
-1. Revisit the explanation before running the code.
-2. Predict the output before executing each example.
-3. Run notebook cells in order.
-4. Change one input value and observe the result.
-5. Review the homework questions and your submitted work.
-6. Record errors and understand why they happened before moving on.
-7. Use the PDF for visual revision after class.
+1. Read the explanation before running a code cell.
+2. Predict the output.
+3. Run the cell and compare the result.
+4. Change one input and observe what changes.
+5. Explain the result in your own words.
+6. Revisit the homework without looking at the solution first.
 
 ---
 
-**Next step:** Continue with Week 02 when the next class material is available. New topics will be documented from their actual course material.
+**Next:** Week 02 — Control Flow & Git Foundations.
