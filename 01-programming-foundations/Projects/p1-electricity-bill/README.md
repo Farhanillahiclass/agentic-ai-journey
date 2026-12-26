@@ -112,7 +112,7 @@ Variables, arithmetic, comparisons, `if / elif / else`, `while` loops, string me
 
 ## Automated calculation tests
 
-Run the **Calculation checks** cell after defining the project functions. It now checks 12 progressive-slab values: 0, 100, 101, 200, 201, 250, 300, 301, 400, 401 and 450 units, plus five meter-reading subtraction cases and complete bill totals for 250 and 450 units.
+Run the **Calculation checks** cell after defining the project functions. It now checks 11 progressive-slab values: 0, 100, 101, 200, 201, 250, 300, 301, 400, 401 and 450 units, plus five meter-reading subtraction cases and complete bill totals for 250 and 450 units.
 
 The test cell uses Python `assert` statements and no third-party testing package.
 
