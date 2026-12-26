@@ -54,8 +54,8 @@ Week 03 introduces loops and strings. The assessed project supplied with the cou
 |---|---|
 | Week 03 study PDF | Available |
 | P1 project folder and notebook | Prepared for review |
-| Calculation checks | Included in notebook |
+| Calculation checks | Expanded automated suite added (12 slab values, meter arithmetic and full bills) |
 | Interactive multi-customer run | Awaiting learner run |
-| Screenshot | Awaiting learner capture |
+| Screenshot | Folder created; awaiting real screenshots |
 | GitHub / LinkedIn submission | Not confirmed |
 | LMS assignment submission | Not confirmed |
