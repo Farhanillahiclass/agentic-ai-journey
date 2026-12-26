@@ -2,62 +2,62 @@
 
 Personal learning repository for the **From Zero to Agentic AI — One-Year Diploma** at MRS Platform.
 
-This repository keeps the three LMS activity types separate: **Weekly Task**, **Quiz**, and **Assignment**.
+This repository separates weekly practice, quizzes, assignment deliverables, PDF study notes and capstone projects.
 
-## Official Course Source
+## Official course source
 
-[RamzanPUCIT/MRS-AI-Course](https://github.com/RamzanPUCIT/MRS-AI-Course) is the reference for official lesson sequence, teaching examples, and course task instructions.
+[RamzanPUCIT/MRS-AI-Course](https://github.com/RamzanPUCIT/MRS-AI-Course) is the reference for official lesson sequence, teaching examples and course instructions.
 
-## Repository Structure
+## Repository structure
 
 ```text
 agentic-ai-journey/
 ├── README.md
 └── 01-programming-foundations/
     ├── week-01/
-    │   ├── README.md
-    │   ├── MRS_Week_01_Handwritten_Notes.pdf
-    │   ├── Weekly-Task.ipynb
-    │   └── Week_01_Assignment.ipynb
     ├── week-02/
-    │   ├── README.md
-    │   ├── MRS_Week_02_Notes.pdf
-    │   ├── Weekly-Task.ipynb
-    │   └── Week_02_Assignment.ipynb
-    └── week-03/
-        └── README.md
+    ├── week-03/
+    └── Projects/
+        ├── README.md
+        └── p1-electricity-bill/
+            ├── README.md
+            └── p1_bill_calculator.ipynb
 ```
 
-## LMS Activity Types
+## Keep course activities separate
 
-| Activity | Repository file / record |
+| Category | Where it belongs |
 |---|---|
-| Weekly Task | Original `Weekly-Task.ipynb`; retained separately |
-| Quiz | Separate LMS activity; status recorded in weekly README |
-| Assignment | `Week_XX_Assignment.ipynb`; contains the learner's own code only |
-| Study Notes | PDF resource; no extra Class-Notes notebook |
+| Weekly practice | Original `Weekly-Task.ipynb` in its week folder |
+| Quiz | Separate LMS activity; record status in the weekly README |
+| Week assignment | Its own assignment notebook or deliverable as specified by the brief |
+| Study notes | PDF files in the relevant week folder |
+| Capstone / project | `01-programming-foundations/Projects/` |
 
-## Weekly Progress
+## Weekly progress
 
-| Week | Study notes | Weekly Task | Quiz | Assignment |
-|---:|---|---|---|---|
-| 01 | PDF available | Submitted (confirmed) | Status not recorded | Assignment notebook prepared; submission not confirmed |
-| 02 | PDF available | Submission not confirmed | Submission not confirmed | Assignment notebook prepared; submission not confirmed |
-| 03 | Add PDF when available | Track separately | Track separately | No completed assignment code supplied yet |
+| Week | Study notes | Main assessed work | Submission status |
+|---:|---|---|---|
+| 01 | PDF available | Week 01 assignment notebook | Weekly Task confirmed submitted; assignment status not confirmed |
+| 02 | PDF available | Week 02 assignment notebook | Not confirmed |
+| 03 | PDF available | P1 Smart Electricity Bill Calculator | Not confirmed |
 
-## Weekly Guides
+## Weekly guides and projects
 
 - [Week 01 — Orientation & Python Basics](./01-programming-foundations/week-01/README.md)
 - [Week 02 — Control Flow & Git Foundations](./01-programming-foundations/week-02/README.md)
+- [Week 03 — Loops and P1 Capstone](./01-programming-foundations/week-03/README.md)
+- [Programming Foundations Projects](./01-programming-foundations/Projects/README.md)
+- [P1 — Smart Electricity Bill Calculator](./01-programming-foundations/Projects/p1-electricity-bill/README.md)
 
-## Repository Rules
+## Repository rules
 
-1. Keep Weekly Task, Quiz, and Assignment as separate LMS activities.
-2. Do not modify original Weekly-Task notebooks when preparing assignment notebooks.
-3. Assignment notebooks contain only the learner's own code cells—no generated explanations or copied official lecture code.
+1. Preserve original Weekly Task notebooks unless explicitly asked to change them.
+2. Keep quizzes separate from notebooks and assignments.
+3. Do not mix capstone projects into weekly practice notebooks.
 4. Keep study notes in PDF format.
-5. Do not create Class-Notes notebooks unless specifically requested.
-6. Never mark an LMS activity submitted unless the learner confirms it.
-7. Do not publish private LMS links, credentials, or access tokens.
+5. Use the official MRS course repository for source lesson material; keep personal solutions in this repository.
+6. Never claim an LMS activity was submitted unless the learner confirms it.
+7. Do not publish private LMS links, credentials or access tokens.
 
-**Learning principle:** Preserve original work and keep every LMS activity in its correct category.
+**Learning principle:** Preserve original course work, keep deliverables in the correct place, and make every project explainable by the learner.
